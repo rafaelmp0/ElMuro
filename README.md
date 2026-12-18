@@ -6,7 +6,6 @@
 - Alumno: Rafael Monge Pampara
 - Curso: 2.º DAM
 - Asignatura: Programación de Servicios y Procesos (PSP)
-- Centro: PROMETEO
 - Lenguaje: Kotlin
 
 ## 1. Introducción
